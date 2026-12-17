@@ -23,10 +23,10 @@ Note that in the commands below mamba and conda are interchangeable,
 apart from `$CONDA_PREFIX`; there is no equivalent `$MAMBA_PREFIX`.
 
 ```bash
+# In the directory that contains this file
 mamba activate RDKit.2026.09.1.Dev
-cd MySQLPlugin
 mkdir build && cd build
-cmake -DMYSQL_INCLUDE_DIR=$CONDA_PREFIX/include/mysql ..
+cmake ..
 cmake --build .
 ctest --output-on-failure
 ```
