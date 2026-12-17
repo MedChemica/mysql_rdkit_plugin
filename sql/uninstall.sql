@@ -1,0 +1,14 @@
+-- Remove MySQL RDKit UDFs
+DROP FUNCTION IF EXISTS rdkit_version;
+DROP FUNCTION IF EXISTS mol_from_smiles;
+DROP FUNCTION IF EXISTS mol_from_molblock;
+DROP FUNCTION IF EXISTS mol_to_smiles;
+DROP FUNCTION IF EXISTS mol_to_smarts;
+DROP FUNCTION IF EXISTS mol_is_valid;
+DROP FUNCTION IF EXISTS mol_from_smarts;
+DROP FUNCTION IF EXISTS mol_substruct_fp;
+DROP FUNCTION IF EXISTS mol_fp_contains;
+DROP FUNCTION IF EXISTS mol_substruct;
+DROP FUNCTION IF EXISTS mol_substruct_count;
+DROP FUNCTION IF EXISTS mol_morgan_fp;
+DROP FUNCTION IF EXISTS mol_morgan_tanimoto;
